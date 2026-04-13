@@ -8,7 +8,4 @@ myenv/
 ml-env/
 .env
 .DS_Store
-images/
 *.pkl
-styles.csv
-*.zip
